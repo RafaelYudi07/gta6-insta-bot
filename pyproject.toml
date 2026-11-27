@@ -1,0 +1,13 @@
+[project]
+name = "gta6bot"
+version = "0.1.0"
+description = "Bot de Instagram (fã) sobre GTA VI: notícias + legendas com IA + respostas automáticas"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+src = ["src"]
